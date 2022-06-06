@@ -2,6 +2,14 @@
 建立完整的怪物行為，包含音效、動畫、3D模型、AI追蹤
 # 二、內容
 * 模型、動畫
+模型與動畫的材料取自Mxamo，裡面包含完整的材質與動畫
+<img width="949" alt="image" src="https://user-images.githubusercontent.com/101797857/172117392-a9b61de6-97e8-4ce3-af68-cf2751099ac3.png">
+
+***
+
 * AI追蹤
+分為兩種模式，第一種怪物會直直的追蹤玩家，第二種在玩家不在攻擊範圍內時怪物會隨設定的waypoint進行巡邏，若玩家進入攻擊距離則會進行追蹤。
+<img width="499" alt="image" src="https://user-images.githubusercontent.com/101797857/172118587-d9de7c02-b9fd-4c08-9ce3-b36cb1daee8c.png">
+
 * 音效
 # 完成
