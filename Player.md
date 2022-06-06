@@ -4,7 +4,7 @@
 [<img width="1000"  src="https://user-images.githubusercontent.com/101856449/172118764-0534bcb2-20a1-40fc-8cd6-b357c19d8dd2.png">](https://youtu.be/IsGHsQXh03k)
 
 # 二、內容
-### * 角色行動、視窗控制
+* ### 角色行動、視窗控制
 
 <img width="600"  src="https://user-images.githubusercontent.com/101856449/172119840-eaa233af-e9da-419b-854c-8acea8717647.png">
 
@@ -20,7 +20,7 @@ movement則是決定了玩家的移動方向，這邊使用Unity預設的方向�
 
 Character Controller中還有更多的設定可以使用，如：腳色跳躍、上樓梯等等，因為我們的遊戲用不到所以就沒有進一步增加玩家的移動方式
 
-### * 角色手電筒設計
+* ### 角色手電筒設計
 ### 手電筒閃燈
 
 <img width="600"  src="https://user-images.githubusercontent.com/101856449/172123172-f0d74f7e-498b-40d9-ae9b-44665072e5e1.png">
@@ -36,9 +36,17 @@ Character Controller中還有更多的設定可以使用，如：腳色跳躍、
 而lightcontrol的範圍設為1-30之間，這樣就能閃燈的頻率不會太高
 
 最後在Update中用InvokeRepeating的方式呼叫FlashingLight這個Method就能達到效果了
+### 手電筒延遲效果
+
+為了讓手電筒更加逼真，因此嘗試使手電筒光線移動的速度比鏡頭(玩家視角)移動的慢一些，以達到仿真的目的
+
+<img width="600"  src="https://user-images.githubusercontent.com/101856449/172130261-c1369999-196f-4af3-859e-ad3181a0d00e.png">
+
+利用玩家鏡頭(Camera)和手電筒的位置相減，接著訂定一個手電筒轉動的速度
+
+最後在Update中使手電筒在轉動時會往玩家鏡頭轉動的方向旋轉，並用固定的速度轉過去即可完成
 
 
-
-### * 角色走路晃動
-### * 角色腳步聲
+* ### 角色走路晃動
+* ### 角色腳步聲
 # 完成
