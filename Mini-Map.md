@@ -15,9 +15,10 @@
 
 
 4. 建立script來處理鏡頭會隨玩家轉頭而跟著旋轉地圖。
-<img width="215" alt="image" src="https://user-images.githubusercontent.com/101797857/172521008-c42f404f-8526-4da5-9299-4a6bcbb49a14.png">
 <img width="381" alt="image" src="https://user-images.githubusercontent.com/101797857/172521038-29dacdf2-5fba-4ae4-8bda-5f3df81b78d8.png">
 
 * 小地圖環境建置
 1. 有了鏡頭與光源的辨識後，就可以將原本的場景(給玩家實際看到的)複製出來，或另外做簡化，並設置minimap的layer
+<img width="576" alt="未命名" src="https://user-images.githubusercontent.com/101797857/172521420-a9028fb0-70b9-4209-875c-87bf142c1ab7.png">
+
 # 完成
