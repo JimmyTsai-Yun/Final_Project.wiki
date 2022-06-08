@@ -19,6 +19,7 @@
 
 * 小地圖環境建置
 1. 有了鏡頭與光源的辨識後，就可以將原本的場景(給玩家實際看到的)複製出來，或另外做簡化，並設置minimap的layer
-<img width="576" alt="未命名" src="https://user-images.githubusercontent.com/101797857/172521420-a9028fb0-70b9-4209-875c-87bf142c1ab7.png">
+<img width="161" alt="未命名" src="https://user-images.githubusercontent.com/101797857/172521563-a2062a46-eadc-4e6d-8b85-0c5b03321f9f.png">
+
 
 # 完成
