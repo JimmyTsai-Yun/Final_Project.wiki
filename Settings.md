@@ -6,7 +6,8 @@
 1. 建立script控制暫停與開始
 2. 宣告全域的布林值變數讓其他所需控制可以判斷遊戲是否正在暫停
 3. 在update 判斷遊戲是否要暫停，並依條件執行resume與 pause的方法
-`void Pause(){
+` 
+void Pause(){
         
         //show the ui
         pauseMenuUI.SetActive(true);
@@ -23,7 +24,8 @@
         // ruduce the monster volume so that 
         // you will not hear them during paused
         MonsterMixer.SetFloat("Monster",-40f);
-    }`
+    } 
+`
 <img width="351" alt="image" src="https://user-images.githubusercontent.com/101797857/172523976-5343213f-6d5c-4885-9209-460d699b0b14.png">
 
 ***
