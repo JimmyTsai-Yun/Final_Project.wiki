@@ -10,7 +10,7 @@ Welcome to the Final_Project !
 # 分工
 * 蔡承耘
 1. Monster 
-2. 建立地圖
+2. 建立地圖&小地圖
 3. UI介面(Settings、主畫面)
 4. 遊戲Intro
 5. Webgl
