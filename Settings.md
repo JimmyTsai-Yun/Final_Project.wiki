@@ -8,7 +8,11 @@
 3. 在update 判斷遊戲是否要暫停，並依條件執行resume與 pause的方法
 <img width="351" alt="image" src="https://user-images.githubusercontent.com/101797857/172523976-5343213f-6d5c-4885-9209-460d699b0b14.png">
 
+***
+
 <img width="346" alt="image" src="https://user-images.githubusercontent.com/101797857/172524022-da7119aa-3495-44e6-bcb0-98bab43a2d74.png">
+
+***
 
 <img width="349" alt="image" src="https://user-images.githubusercontent.com/101797857/172524092-9855d4b0-7c39-4e57-8b43-55fbe739871d.png">
 
